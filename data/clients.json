@@ -1,0 +1,91 @@
+[
+  {
+    "id": "client-001",
+    "staticProfile": {
+      "name": "James & Maria Anderson",
+      "clientNames": {
+        "client1": "James",
+        "client2": "Maria"
+      },
+      "dateOfBirth": {
+        "client1": "1965-03-14",
+        "client2": "1968-07-22"
+      },
+      "ssnLast4": {
+        "client1": "4821",
+        "client2": "7395"
+      },
+      "monthlySalary": 18500,
+      "agreedExpenseBudget": 9200
+    },
+    "accountStructure": {
+      "retirement": {
+        "client1": [
+          {
+            "id": "ret-c1-001",
+            "label": "Fidelity 401(k)",
+            "institution": "Fidelity",
+            "balance": 485000
+          },
+          {
+            "id": "ret-c1-002",
+            "label": "Traditional IRA",
+            "institution": "Schwab",
+            "balance": 212000
+          }
+        ],
+        "client2": [
+          {
+            "id": "ret-c2-001",
+            "label": "Vanguard 403(b)",
+            "institution": "Vanguard",
+            "balance": 318000
+          }
+        ]
+      },
+      "nonRetirement": [
+        {
+          "id": "nr-001",
+          "label": "Joint Brokerage",
+          "institution": "Schwab",
+          "balance": 156000
+        },
+        {
+          "id": "nr-002",
+          "label": "High-Yield Savings",
+          "institution": "Ally Bank",
+          "balance": 42000
+        }
+      ],
+      "trust": [
+        {
+          "id": "trust-001",
+          "label": "Family Revocable Trust",
+          "address": "1240 Oakwood Lane, Austin, TX 78704",
+          "zillowValue": 875000
+        }
+      ],
+      "liabilities": [
+        {
+          "id": "liab-001",
+          "label": "Primary Mortgage",
+          "creditor": "Chase",
+          "balance": 285000
+        },
+        {
+          "id": "liab-002",
+          "label": "Auto Loan",
+          "creditor": "Toyota Financial",
+          "balance": 18500
+        }
+      ]
+    },
+    "sacs": {
+      "inflow": 22100,
+      "outflow": 9800
+    },
+    "reserves": {
+      "insuranceDeductibles": 15000
+    }
+  }
+]

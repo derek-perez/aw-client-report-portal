@@ -1,0 +1,17 @@
+{
+  "name": "aw-client-report-portal",
+  "version": "1.0.0",
+  "description": "AW Client Report Portal — MVP API",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "pdfkit": "^0.18.0"
+  }
+}
